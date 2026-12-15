@@ -1,0 +1,318 @@
+\documentclass[14pt]{extarticle}
+
+\usepackage[english]{babel}
+\usepackage{iftex}
+\pagestyle{empty}
+\usepackage[margin=.5in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{mathptmx} % Times for math (and for text under pdfLaTeX)
+\ifXeTeX
+  % Tectonic/XeTeX: mathptmx's text font doesn't apply, so use TeX Gyre
+  % Termes (a Times clone) to keep the same look as pdfLaTeX.
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[
+    Extension = .otf,
+    UprightFont = *-regular,
+    BoldFont = *-bold,
+    ItalicFont = *-italic,
+    BoldItalicFont = *-bolditalic
+  ]
+\else
+  \usepackage[utf8]{inputenc}
+\fi
+\usepackage{hyperref}
+\hypersetup{hidelinks} % clickable links without colored boxes
+\usepackage{hanging}
+\usepackage{needspace} % keep each entry header with its bullets across page breaks
+\usepackage{xcolor}
+
+\titleformat{\section}{
+    \vspace{-1em}\scshape\Large
+}{}{0em}{}[\titlerule \vspace{-.5em}]
+
+\setlength{\parindent}{0pt}
+
+\setlist{
+    nosep, leftmargin=1em,
+    label=\raisebox{0.25ex}{\tiny$\bullet$}
+}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%----------HEADING----------
+\centering
+{\huge\textbf{Ayush Chakraborty}} % Print the main header
+
+\vspace{12pt}
+
+\textgreater \hspace{1pt} \href{mailto:achakraborty@alumni.olin.edu}{achakraborty@alumni.olin.edu} \quad \textgreater \hspace{1pt} \href{https://ayushchakra.github.io}{ayushchakra.github.io}
+
+\flushleft
+% \begin{center}
+%     {\Large\textbf{Ayush Chakraborty}} \hfill ayushchakra.github.io
+
+%     achakraborty@alumni.olin.edu \hfill linkedin.com/in/ayushchakraborty/
+    
+% \end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+
+\needspace{5\baselineskip}
+\textbf{Olin College of Engineering} \hfill Needham, MA 
+\\
+\textit{Bachelor of Science in Engineering: Robotics \textbar\ GPA: 3.96/4.00} \hfill Sep 2021 - Dec 2024
+\begin{itemize}
+    \item Recipient of 50\% merit-based Olin Tuition Scholarship
+    \item Recipient of \$8,000 Novartis National Merit Corporate Scholarship
+    \item Cross-registered at Wellesley College and Brandeis University in Economics
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{Stanford University} \hfill Stanford, CA
+\\
+\textit{Non-Degree Graduate Coursework} \hfill Jan 2026 - Jun 2026
+\begin{itemize}
+    \item CS205L: Continuous Mathematical Methods with an Emphasis on Machine Learning (A+), Winter 2026
+    \item CS231N: Deep Learning for Computer Vision (A-), Spring 2026
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Research Experience}
+\needspace{5\baselineskip}
+\textbf{Olin College Crowdsourcing and Machine Learning Laboratory} \hfill Needham, MA
+\\
+\textit{Undergraduate Researcher under Professor Paul Ruvolo} \hfill Dec 2021 - Dec 2025
+\begin{itemize}
+    \item Worked with 60+ members of the blind and visually impaired (BVI) community to understand the challenges of navigating public spaces and to solicit feedback on the technologies we developed
+    \item Developed an illumination-robust scene coordinate regression model for higher localization accuracy across varying lighting conditions
+    \item Created a camera-based mobile application with a backend pose graph optimizer to map key landmarks in a building, allowing BVI individuals to independently navigate buildings while gaining spatial context about their surroundings
+    \item Designed the shift metric, a pseudo-ground-truth metric that quantifies how much the pose-marker graph shifts each time a user re-localizes, and used it in a parameter sweep over the graph optimization to select the hyperparameters that produced the most stable maps
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+
+\needspace{5\baselineskip}
+\textbf{Olin College Human Augmentation Laboratory} \hfill Needham, MA
+\\
+\textit{Undergraduate Researcher under Professor Sam Michalka} \hfill Sep 2021 - May 2024
+\begin{itemize}
+    \item Designed and implemented a backend EMG signal classifier with data pre-processing and a nearest neighbor algorithm to classify hand signals
+    \item Integrated an 8-channel EMG sensor to detect hand signals that modify visual stimuli on a Magic Leap AR headset in real time
+    \item Analyzed trial data from the Sternberg experiment (adapted for virtual reality) to correlate EEG signals with cognitive load using independent component analysis and a nearest neighbor search
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{Olin College Human Interactive Robotics Laboratory} \hfill Needham, MA
+\\
+\textit{Undergraduate Researcher under Professor David Barrett} \hfill Sep 2021 - May 2022
+\begin{itemize}
+    \item Programmed a Universal Robots arm to match 25 unique shape blocks into their corresponding slots as quickly as possible
+    \item Used ROS, Python, and OpenCV to control the arm to lift each piece, move it into the camera's view, classify the shape, and place it in its corresponding slot
+\end{itemize}
+
+\section{Publications and Presentations}
+\begin{hangparas}{.25in}{1}
+WORKSHOP PAPERS
+
+P. Ruvolo, \textbf{A. Chakraborty}, R. Dave, R. Li, D. Mazza, X. Shen, R. Siddique, and K. Suresh. ``The Invisible Map: Visual-Inertial SLAM with Fiducial Markers for Smartphone-based Indoor Navigation,'' \textit{International Conference on Intelligent Robots and Systems (IROS), Closing the Loop on Localization Workshop}, 2023.
+\newline
+
+PRESENTATIONS
+
+V. Eswaranandam, \textbf{A. Chakraborty}, E. Johansen, B. Minch, S. Govindasamy. ``Development of a Hearing Probe for Low Cost Newborn Hearing Screening Device,'' \textit{Global Humanitarian Technology Conference}, 2025.
+\newline
+
+
+PROFESSIONAL PUBLICATIONS
+
+\textbf{A. Chakraborty}. ``Engineering Accessibility With a Low-Cost Screening Device,'' \textit{American Speech-Language-Hearing Association Leader}, 2025.
+\newline
+\end{hangparas}
+
+\section{Teaching Experience}
+\needspace{5\baselineskip}
+\textbf{Advanced Systems Programming in Rust (ENGR3599)}
+\\
+\textit{Co-Instructor at Olin College} \hfill Fall 2024
+\begin{itemize}
+    \item Designed and co-taught a semester-long course on advanced systems programming (networking, concurrency, device drivers, etc.) in Rust
+    \item Gained approval from Olin's Academic Review Board and developed course material aligned with Olin's experiential learning model, with mentorship from two faculty advisors
+    \item Mentored four student teams on final projects, supporting independent research and practical applications of the course material
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{A Computational Introduction to Robotics (ENGR3590)}
+\\
+\textit{Teaching Assistant at Olin College} \hfill Fall 2023, Fall 2024
+\begin{itemize}
+    \item Designed an interactive module on visual SLAM to introduce fundamental concepts in computer vision and give students hands-on exposure
+    \item Developed starter code for a LiDAR-based Bayesian filter in C++ to be deployed on a vacuuming robot
+    \item Provided mentorship and technical guidance for final projects, including robotic arm manipulation for a chess agent, drone-based visual SLAM, and NeRF-based scene comparison
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{Image Processing, Reconstruction, and Analysis (ENGR3499)}
+\\
+\textit{Teaching Assistant at Olin College} \hfill Fall 2024
+\begin{itemize}
+    \item Developed interactive code walkthroughs to reinforce lecture content in Python and MATLAB
+    \item Graded weekly assignments to deliver prompt and constructive feedback to students
+    \item Provided mentorship and technical guidance for two final projects: multi-image stitching through keypoint matching and tumor classification in MRI scans
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{Additional Teaching Assistant Roles}
+\\
+\textit{Olin College}
+\begin{itemize}
+    \item Discrete Mathematics (MTH2110), Fall 2024
+    \item Software Design (ENGR2510), Spring 2024
+    \item Quantitative Engineering Analysis 2 (ENGX2005), Spring 2024
+    \item Quantitative Engineering Analysis 1 (ENGX2000), Fall 2022
+\end{itemize}
+
+\section{Grants, Honors, and Awards}
+\needspace{5\baselineskip}
+\textbf{Perkins School for the Blind HackDisability: AI for Accessibility Winner} \hfill Feb 2024
+\begin{itemize}
+    \item Developed a Bluetooth beacon-based system that provides auditory cues to users about their surroundings as they navigate a space, replicating the visual information sighted individuals acquire when exploring new environments
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{Student Academic Grant,} \textit{Olin College} \hfill Fall 2023
+\begin{itemize}
+    \item Provided to fund research and presentation of \textit{The Invisible Map}, an accessibility-focused visual navigation system, at IROS 2023
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{Assistive Technology Grant,} \textit{Olin College} \hfill Summer 2022
+\begin{itemize}
+    \item Provided to support summer work developing assistive technology for blind and visually impaired individuals through large-scale co-design
+\end{itemize}
+
+\section{Work Experience}
+\needspace{5\baselineskip}
+\textbf{Figure AI} \hfill San Jose, CA
+\\
+\textit{Senior Software Engineer} \hfill Aug 2026 - Present
+\begin{itemize}
+    \item Own end-of-line testing for Figure's humanoid robots and custom wearable suits that capture human motion and perception data, ensuring every system is fully functional before use
+    \item Raised full robot first-pass yield from 9\% to 53\% by driving hardware fixes, increasing upstream testing, and improving software and control stability
+    \item Conduct first-level bring-up for new hardware, integrating power, compute, sensing, and actuation
+\end{itemize}
+\needspace{4\baselineskip}
+\textit{Software Engineer} \hfill Oct 2025 - Aug 2026
+\begin{itemize}
+    \item Supported systems integration of the torso subsystem, analyzing power-sequencing behavior, compute bring-up, and communication reliability (CAN, Ethernet, etc.) across sensor and control interfaces
+    \item Designed and implemented automated end-of-line testers to validate the primary robot compute module, pelvis, and torso assemblies
+    \item Collaborated with electrical, firmware, and autonomy engineers to trace system-level faults and develop reproducible methods for validating large-scale robotic hardware
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{Tesla} \hfill Palo Alto, CA
+\\
+\textit{Body Controls Validation Engineer} \hfill Feb 2025 - Sep 2025
+\begin{itemize}
+    \item Led validation of all exterior lighting behaviors across 9 vehicle platforms, ensuring homologation compliance and regression-free releases through in-vehicle and simulated testing
+    \item Built the full software stack for an FPGA-backed hardware-in-the-loop simulation platform to support high-fidelity, low-latency validation of embedded control systems
+    \item Developed an internal tool to improve visibility and tracking of regression test coverage
+\end{itemize}
+\needspace{4\baselineskip}
+\textit{Body Controls Developer Intern} \hfill May 2024 - Aug 2024
+\begin{itemize}
+    \item Refined control algorithms for low-voltage systems to improve performance
+    \item Developed a new LIN communication stack with automated setup and data validation to prevent software regressions
+\end{itemize}
+\needspace{4\baselineskip}
+\textit{Body Controls Validation Intern} \hfill Jan 2023 - Jul 2023
+\begin{itemize}
+    \item Created mock hardware communication drivers (LIN, I2C, etc.) and software models for ASICs to emulate microcontrollers and surrounding circuitry for high-fidelity simulations
+    \item Developed software for parsing schematic files to automatically configure simulation environments for regression testing
+    \item Developed a suite of lighting tests for three new vehicle programs (8,000+ test cases)
+\end{itemize}
+\vspace{6pt} % gap between entries
+\needspace{5\baselineskip}
+\textbf{Raia Health} \hfill London, UK
+\\
+\textit{Part-Time Software Developer Intern} \hfill Aug 2024 - Dec 2024
+\begin{itemize}
+    \item Developed a passive data analytics dashboard that displays mobility metrics of cancer patients, enabling administrators to monitor patient status
+    \item Developed a backend data analysis platform to track and analyze the time patients spend at various locations through GPS data to monitor mobility trends during post-treatment periods
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{Olin Electric Motorsports (Formula SAE Electric)} \hfill Needham, MA
+\\
+\textit{Senior Embedded Engineer} \hfill Jun 2023 - Dec 2024
+\begin{itemize}
+    \item Led the electrical integration for the 6th iteration of Olin's electric FSAE race car, delivering the first vehicle in five years to pass electrical inspection
+    \item Developed firmware to acquire sensor readings of the vehicle's batteries to ensure each cell remains within safe bounds while managing limited computational resources
+\end{itemize}
+\needspace{4\baselineskip}
+\textit{Vehicle Infrastructure and Optimization Subteam Lead} \hfill Jun 2022 - May 2023
+\begin{itemize}
+    \item Developed device drivers to interface with sensors on the vehicle (e.g., IMUs, wheel speed sensors, and suspension potentiometers) to aggregate data on vehicle performance
+    \item Mentored the design, assembly, and integration of a robust charging system for the 400V battery pack
+    \item Achieved the highest member retention of any electrical subteam during the 2023 season
+\end{itemize}
+\needspace{4\baselineskip}
+\textit{Software Engineer} \hfill Aug 2021 - May 2022
+\begin{itemize}
+    \item Designed an auto-updating web application to organize and document PCB schematics, layouts, and materials for each iteration of Olin's electric FSAE racecar, enabling efficient access to the team's electric system history and status
+\end{itemize}
+
+\section{Projects}
+\needspace{5\baselineskip}
+\textbf{Basketball Game-State Reconstruction for Accessible Viewership}
+\\
+\textit{Stanford CS231N Final Project (with A. Dass and H. Qi)} \hfill Spring 2026
+\begin{itemize}
+    \item Co-developed a computer vision pipeline that converts single-camera basketball footage into a structured game state (a top-down court minimap, team and jersey labels, and a stream of passes, shots, and rebounds) for display on a haptic tablet for blind and low-vision fans
+    \item Built the court keypoint extraction stage, using a YOLOv11-pose model to locate 33 court landmarks in each frame that anchor the per-frame homography from image pixels to court coordinates
+    \item Built the player tracking stage, CourtSort: a Kalman filter tracker whose state lives in court coordinates rather than image pixels, giving a perspective-invariant motion prior that reduces identity switches during occlusion
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{Hearing Loss Detection Device}
+\\
+\textit{Affordable Design and Entrepreneurship Capstone} \hfill Jan 2024 - Dec 2024
+\begin{itemize}
+    \item Implemented the Distortion Product Otoacoustic Emissions (DPOAE) algorithm on an STM32 microcontroller to enable full system trials on human ears
+    \item Collaborated with audiologists and audiology technicians across the US and Guatemala to design a more intuitive user interface for conducting hearing tests on newborns
+    \item Developed a new hardware prototype of the team's device with greater computing power and more robust probe connections
+    \item Characterized the frequency response of the system's speakers and microphone to ensure linearity and prevent any distortion that could affect test accuracy
+\end{itemize}
+\vspace{6pt} % gap between entries
+
+\needspace{5\baselineskip}
+\textbf{F1Tenth Racecar}
+\\
+\textit{A Computational Introduction to Robotics Final Project} \hfill Nov 2022 - Dec 2022
+\begin{itemize}
+    \item Designed, built, and programmed a 1:10-scale RC car to autonomously navigate a 1:10-scale Formula 1 race circuit
+    \item Integrated a bundle adjustment-based SLAM system for precise vehicle localization and track mapping
+    \item Implemented low-level motor/servo control alongside high-level linear-quadratic regulator and path follower algorithms to enable the vehicle to quickly follow a race trajectory
+\end{itemize}
+
+
+%-------------------------------------------
+\end{document}
+
+
+% misc:
+% oco

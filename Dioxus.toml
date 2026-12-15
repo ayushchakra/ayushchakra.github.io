@@ -1,0 +1,11 @@
+[application]
+name = "portfolio"
+asset_dir = "assets"
+
+[web.app]
+title = "Ayush Chakraborty"
+
+[web.watcher]
+watch_path = ["src", "assets", "content", "cv"]
+reload_html = true
+index_on_404 = true

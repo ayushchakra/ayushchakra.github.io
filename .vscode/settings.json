@@ -1,0 +1,23 @@
+{
+  // Build LaTeX (cv/main.tex) with Tectonic: prebuilt binary at ~/.cargo/bin/tectonic (github.com/tectonic-typesetting/tectonic releases).
+  // Packages are downloaded on first build and cached afterwards.
+  "latex-workshop.latex.tools": [
+    {
+      "name": "tectonic",
+      // Wrapper builds in a temp folder and swaps the PDF in atomically, so the
+      // viewer never loads a half-written file (which shows as blank / 0 pages).
+      "command": "/bin/sh",
+      "args": ["%WORKSPACE_FOLDER%/.vscode/latex-build.sh", "%DOC_EXT%", "%OUTDIR%"],
+      "env": {}
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "tectonic",
+      "tools": ["tectonic"]
+    }
+  ],
+  "latex-workshop.latex.recipe.default": "tectonic",
+  "latex-workshop.latex.outDir": "%DIR%",
+  "latex-workshop.view.pdf.viewer": "tab"
+}

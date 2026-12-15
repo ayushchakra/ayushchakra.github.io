@@ -1,3 +1,3 @@
 Stuff Left to do:
-- update invisible map demo video
-- add IM final presentation video
+- update invisible map demo video (TODO: add URL)
+- add IM final presentation video (TODO: add URL)
