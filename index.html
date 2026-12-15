@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- dx fills this in from [web.app] title in Dioxus.toml -->
+    <title></title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Ayush Chakraborty builds assistive technology. Senior Software Engineer at Figure AI; previously Tesla; B.S. in Engineering: Robotics, Olin College." />
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Link previews (Slack, iMessage, LinkedIn, email). These must be static:
+         preview bots don't run the app's JavaScript. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ayush Chakraborty" />
+    <meta property="og:title" content="Ayush Chakraborty" />
+    <meta property="og:description" content="I build assistive technology that expands what people can do. Senior Software Engineer at Figure AI; previously Tesla; Olin College." />
+    <meta property="og:url" content="https://ayushchakra.github.io/" />
+    <meta property="og:image" content="https://i.imgur.com/SknwsKO.jpg" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Match the page background before the app loads, so there's no white flash in dark mode. -->
+    <style>
+      html { background: #f6f5f1; }
+      @media (prefers-color-scheme: dark) { html { background: #11171c; } }
+    </style>
+  </head>
+  <body>
+    <div id="main"></div>
+  </body>
+</html>

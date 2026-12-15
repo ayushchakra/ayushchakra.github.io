@@ -1,0 +1,17 @@
+/target
+/dist
+.DS_Store
+
+# LaTeX build byproducts (cv/)
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+.latex-build.*/
+
+# Private drafts and old Jekyll output: never commit
+/temp/
+/_site/
+/cv/Ayush_Chakraborty_CV.pdf
